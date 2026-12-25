@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.1",
+  "date": "2026-12-25",
+  "notes": [
+   "Correction de la voix : choix de la gamme pour chaque prise, et détection automatique.",
+   "iPad : bouton Agrandir, pincer pour zoomer, appui long sur une région, remise à zéro d'un réglage en touchant sa valeur.",
+   "Beaucoup moins de mémoire utilisée et batterie économisée au repos."
+  ]
+ },
+ {
   "version": "1.0",
   "date": "2026-12-25",
   "notes": [
