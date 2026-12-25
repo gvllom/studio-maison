@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.2",
+  "date": "2026-12-25",
+  "notes": [
+   "Copie de secours : un seul fichier avec tous vos projets et enregistrements, et un rappel quand des projets ont changé.",
+   "Pastille sur le bouton Fichier quand une mise à jour est disponible.",
+   "Page Nouveautés avec l'historique des versions."
+  ]
+ },
+ {
   "version": "1.1.1",
   "date": "2026-12-25",
   "notes": [
