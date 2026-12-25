@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.1.1",
+  "date": "2026-12-25",
+  "notes": [
+   "iPad : les projets s'enregistrent dans un format reconnu par l'app Fichiers.",
+   "Bouton Télécharger en secours, et message clair si l'iPad refuse le partage.",
+   "iPad avec trackpad ou clavier mieux reconnu."
+  ]
+ },
+ {
   "version": "1.1",
   "date": "2026-12-25",
   "notes": [
